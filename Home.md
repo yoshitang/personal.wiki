@@ -1,6 +1,8 @@
 # Good link
 
 # Game
+* [スクラム体験ゲーム](https://qiita.com/shoki_kitajima/items/1016b934c328bbd92495)
+
 
 # Workshop
 
