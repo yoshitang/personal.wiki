@@ -6,6 +6,7 @@
 
 # Workshop
 * [能力開発データベース](http://noukai.tetras.uitec.jeed.or.jp/giho/main.shtml)
+* [liberating Structures](http://www.liberatingstructures.com/ls-menu)
 
 # Favorite
 
