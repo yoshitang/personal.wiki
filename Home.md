@@ -9,6 +9,8 @@
 * [Liberating Structures](http://www.liberatingstructures.com/ls-menu)
 
 # Favorite
+* [心理的安全性とソフトウェア化する社会](https://speakerdeck.com/hirokidaichi/psychological-safety-and-software-based-society)
+
 
 # My outcome
 
