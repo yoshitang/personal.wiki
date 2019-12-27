@@ -5,6 +5,7 @@
 
 
 # Workshop
+* [能力開発データベース](http://noukai.tetras.uitec.jeed.or.jp/giho/main.shtml)
 
 # Favorite
 
