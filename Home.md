@@ -1,10 +1,17 @@
++ [チームの期待値を合わせる！ドラッカー風エクササイズとタックマンモデルを組み合わせた結果](https://backlog.com/ja/blog/drucker-exercise-meets-tuckman-model/)
+
 ## Swarming
 
 + [スウォーミングとは何か，なぜやるか](http://t-and-p.hatenablog.com/entry/2018/03/11/swarming-what-why)
 
+## Retrospective
+
++ [プロジェクトのふりかえりの進め方の例](https://qiita.com/viva_tweet_x/items/2706a51b4dd835552481)
++ [ふりかえりはチームのグラデーションを上げる](https://qiita.com/viva_tweet_x/items/1795a80df1476bfa5e36)
+
 # Game
 + [スクラム体験ゲーム](https://qiita.com/shoki_kitajima/items/1016b934c328bbd92495)
-
++ [共感トランプ](http://nvc-japan.net/material/empathy_cards/)
 
 # Workshop
 + [能力開発データベース](http://noukai.tetras.uitec.jeed.or.jp/giho/main.shtml)
@@ -18,3 +25,7 @@
 
 [Global TPM workshop](https://engineering.linecorp.com/ja/blog/line-global-technical-project-manager-workshop-report/)  
 [EOF2019登壇](https://engineering.linecorp.com/ja/blog/eof2019-report/)
+
+# podcast
+
++ [ふりかえりam](https://anchor.fm/furikaerisuruo/episodes/ep-1-amPodcast---viva_tweet_xhiguyume-Podcast-ea1lk9)
