@@ -29,3 +29,8 @@
 # podcast
 
 + [ふりかえりam](https://anchor.fm/furikaerisuruo/episodes/ep-1-amPodcast---viva_tweet_xhiguyume-Podcast-ea1lk9)
+
+
+# Event
++ [RSGT](https://2020.scrumgatheringtokyo.org/) (Jan)  
++ [Developers summit](https://event.shoeisha.jp/devsumi/20200213) (Feb)
