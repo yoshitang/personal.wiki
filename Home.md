@@ -34,3 +34,6 @@
 # Event
 + [RSGT](https://2020.scrumgatheringtokyo.org/) (Jan)  
 + [Developers summit](https://event.shoeisha.jp/devsumi/20200213) (Feb)
++ [GSGT](https://www.scrumalliance.org/courses-events/events/global-scrum-gathering)
+ + [NewYork](https://events.scrumalliance.org/sgnyc20) (2020 May)
+ + [Lisbon](https://events.scrumalliance.org/sglis20) (2020 Oct)
