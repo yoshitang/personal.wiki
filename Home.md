@@ -17,19 +17,19 @@
 + [能力開発データベース](http://noukai.tetras.uitec.jeed.or.jp/giho/main.shtml)
 + [Liberating Structures](http://www.liberatingstructures.com/ls-menu)
 
+# 法則系
++ https://www.teamgantt.com/blog/what-is-the-ideal-team-size-to-maximize-productivity
+
 # Favorite
 + [心理的安全性とソフトウェア化する社会](https://speakerdeck.com/hirokidaichi/psychological-safety-and-software-based-society)
 
 
 # My outcome
-
-[Global TPM workshop](https://engineering.linecorp.com/ja/blog/line-global-technical-project-manager-workshop-report/)  
-[EOF2019登壇](https://engineering.linecorp.com/ja/blog/eof2019-report/)
++ [Global TPM workshop](https://engineering.linecorp.com/ja/blog/line-global-technical-project-manager-workshop-report/)  
++ [EOF2019登壇](https://engineering.linecorp.com/ja/blog/eof2019-report/)
 
 # podcast
-
 + [ふりかえりam](https://anchor.fm/furikaerisuruo/episodes/ep-1-amPodcast---viva_tweet_xhiguyume-Podcast-ea1lk9)
-
 
 # Event
 + [RSGT](https://2020.scrumgatheringtokyo.org/) (Jan)  
