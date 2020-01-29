@@ -1,13 +1,22 @@
 + [チームの期待値を合わせる！ドラッカー風エクササイズとタックマンモデルを組み合わせた結果](https://backlog.com/ja/blog/drucker-exercise-meets-tuckman-model/)
 
 ## Swarming
-
 + [スウォーミングとは何か，なぜやるか](http://t-and-p.hatenablog.com/entry/2018/03/11/swarming-what-why)
 
 ## Retrospective
-
 + [プロジェクトのふりかえりの進め方の例](https://qiita.com/viva_tweet_x/items/2706a51b4dd835552481)
 + [ふりかえりはチームのグラデーションを上げる](https://qiita.com/viva_tweet_x/items/1795a80df1476bfa5e36)
+
+
+## ice breaker
++ Two true One lie
++ Guess the question from answer
++ Air plane game
++ Years of coin : コインの製造年の自分の出来事を紹介する
++ One common thing : 各参加者との共通点を探してリストアップ
++ Question to be minor : 2~参加者の半数以下の人数が一致しそうな二択質問を設問する
++ values card を使う : トレーディングカード風に
+
 
 # Game
 + [スクラム体験ゲーム](https://qiita.com/shoki_kitajima/items/1016b934c328bbd92495)
