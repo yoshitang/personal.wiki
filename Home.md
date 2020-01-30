@@ -13,7 +13,9 @@
 + Guess the question from answer
 + Air plane game
 + Years of coin : コインの製造年の自分の出来事を紹介する
-+ One common thing : 各参加者との共通点を探してリストアップ
++ 共通点を探す系
+ + One common thing : 全参加者とのそれぞれの共通点を探してリストアップ
+ + ペアを決めて、共通点を多く見つけたペアが勝ち
 + Question to be minor : 2~参加者の半数以下の人数が一致しそうな二択質問を設問する
 + values card を使う : トレーディングカード風に
 
