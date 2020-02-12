@@ -27,11 +27,13 @@
 # Workshop
 + [能力開発データベース](http://noukai.tetras.uitec.jeed.or.jp/giho/main.shtml)
 + [Liberating Structures](http://www.liberatingstructures.com/ls-menu)
++ チームビルディング
+  + https://www.kaonavi.jp/dictionary/team-building/
+  + https://www.kaigishitu.com/meeting-hacks/detail/id=36462
 
 # 法則/モデル系
 + https://www.teamgantt.com/blog/what-is-the-ideal-team-size-to-maximize-productivity
 + https://www.crossculture.com/the-lewis-model-dimensions-of-behaviour/
-
 # Favorite
 + [心理的安全性とソフトウェア化する社会](https://speakerdeck.com/hirokidaichi/psychological-safety-and-software-based-society)
 
