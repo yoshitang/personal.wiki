@@ -41,6 +41,8 @@
 # etc
 + [moonshot thinking](https://medium.com/future-today/understanding-moonshot-thinking-783e3399c611)
 + [osborns check list](https://www.ifm.eng.cam.ac.uk/research/dmg/tools-and-techniques/osborns-checklist/)
++ [6 management style](https://www.cleverism.com/management-styles/)
++ [Powerful question](https://www.forbes.com/sites/forbescoachescouncil/2018/06/21/16-powerful-questions-coaches-ask-their-clients-to-help-achieve-their-goals/#5d79c7ea65e0)
 
 
 # My outcome
