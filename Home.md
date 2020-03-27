@@ -44,6 +44,8 @@
 + [6 management style](https://www.cleverism.com/management-styles/)
 + [Powerful question](https://www.forbes.com/sites/forbescoachescouncil/2018/06/21/16-powerful-questions-coaches-ask-their-clients-to-help-achieve-their-goals/#5d79c7ea65e0)
 + [マネジメント秘伝のタレ](http://waysaku.hatenablog.com/entry/2017/02/05/004758)
++ [効果的なリモート会議にするためのプラクティス](https://iwashi.co/2020/03/27/Effective-Remote-Meeting)
++ [プロジェクトリーダーというお仕事](https://qiita.com/br_branch/items/bbbaba835b45e79efa5b)
 
 
 # My outcome
