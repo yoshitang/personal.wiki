@@ -6,6 +6,7 @@
 ## Retrospective
 + [プロジェクトのふりかえりの進め方の例](https://qiita.com/viva_tweet_x/items/2706a51b4dd835552481)
 + [ふりかえりはチームのグラデーションを上げる](https://qiita.com/viva_tweet_x/items/1795a80df1476bfa5e36)
++ [ふりかえりワークショップ](https://speakerdeck.com/viva_tweet_x/cheng-chang-wojia-su-saseruhurikaerishi-jian-wakusiyotupu)
 
 
 ## ice breaker
