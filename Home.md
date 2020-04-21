@@ -32,6 +32,9 @@
   + https://www.kaonavi.jp/dictionary/team-building/
   + https://www.kaigishitu.com/meeting-hacks/detail/id=36462
 
+# Training
++ [Agile開発(藤村新)](https://www.slideshare.net/aratafuji/ss-69712866)
+
 # 法則/モデル系
 + https://www.teamgantt.com/blog/what-is-the-ideal-team-size-to-maximize-productivity
 + https://www.crossculture.com/the-lewis-model-dimensions-of-behaviour/
