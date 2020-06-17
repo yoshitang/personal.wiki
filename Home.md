@@ -58,6 +58,9 @@
 + [Global TPM workshop](https://engineering.linecorp.com/ja/blog/line-global-technical-project-manager-workshop-report/)  
 + [EOF2019登壇](https://engineering.linecorp.com/ja/blog/eof2019-report/)
 
+# blog
++ [Backlog](https://backlog.com/ja/blog/)
+
 # podcast
 + [ふりかえりam](https://anchor.fm/furikaerisuruo/episodes/ep-1-amPodcast---viva_tweet_xhiguyume-Podcast-ea1lk9)
 
