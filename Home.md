@@ -8,6 +8,8 @@
 + [ふりかえりはチームのグラデーションを上げる](https://qiita.com/viva_tweet_x/items/1795a80df1476bfa5e36)
 + [ふりかえりワークショップ](https://speakerdeck.com/viva_tweet_x/cheng-chang-wojia-su-saseruhurikaerishi-jian-wakusiyotupu)
 
+## Tool
++ [ジョハリの窓](https://potect-a.com/johari-app/)
 
 ## ice breaker
 + Two true One lie
